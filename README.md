@@ -6,6 +6,8 @@ Check my website : [teamss.fr](https://teamss.fr)
 
 #### Projects
 
+- [vity](https://github.com/teamssUTXO/vity) : Notes, day sessions and reminders for Windows, driven by your AI  
+  `Windows app` · `Tauri` · `AI`
 - [Bitcoin MCP Server](https://github.com/teamssUTXO/bitcoin_mcp) : MCP Server dedicated to Bitcoin ecosystem  
   `Python` · `AI` · `Bitcoin`
 - [CodeStar](https://github.com/CodeStar-Project) : Open-source & self-hosted e-learning platform  
